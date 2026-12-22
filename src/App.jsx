@@ -4,17 +4,17 @@ function App() {
     return (
         <>
             {/* {<!-- Inicio header --> */}
-            <header class="header container">
-                <h1 class="h1Header">Color Picker</h1>
+            <header className="header container">
+                <h1 className="h1Header">Color Picker</h1>
             </header>
             {/* <!-- Fin header --> */}
 
             {/* <!-- Inicio main --> */}
-            <main class="main">
+            <main className="main">
                 {/* {<!-- section de seleccionar color --> */}
-                <section class="containerColorPicker container">
+                <section className="containerColorPicker container">
                     {/* {<!-- article input color --> */}
-                    <article class="articleContainer container">
+                    <article className="articleContainer container">
                         <form>
                             <label for="colorSelector">
                                 Da click en el cuadro
@@ -23,47 +23,50 @@ function App() {
                                 type="color"
                                 name="colorSelector"
                                 id="colorSelector"
-                                class="colorSelector"
+                                className="colorSelector"
                                 value="#c7ccfc"
                             />
                         </form>
                         <p>Luego presiona el botón Convertir</p>
-                        <button id="buttonPresionar" class="buttonPresionar">
+                        <button
+                            id="buttonPresionar"
+                            className="buttonPresionar"
+                        >
                             Convertir
                         </button>
                     </article>
                     {/*  <!-- fin article --> */}
 
                     {/*  {<!-- article resultado --> */}
-                    <article class="articleContainer container">
-                        <div class="formatoColor">
-                            <div id="cuadroColor" class="cuadroColor"></div>
+                    <article className="articleContainer container">
+                        <div className="formatoColor">
+                            <div id="cuadroColor" className="cuadroColor"></div>
                         </div>
-                        <div class="formatoColor">
-                            <div class="textoFormatoContenedor">
-                                <p class="textoFormato">HEX:</p>
+                        <div className="formatoColor">
+                            <div className="textoFormatoContenedor">
+                                <p className="textoFormato">HEX:</p>
                                 <p
                                     id="textoColorHexadecimal"
-                                    class="textoColor"
+                                    className="textoColor"
                                 >
                                     #c7ccfc
                                 </p>
                                 <p>
                                     <i
-                                        class="bi bi-copy"
+                                        className="bi bi-copy"
                                         id="iconoCopiarHexadecimal"
                                     ></i>
                                 </p>
                             </div>
-                            <div class="textoFormatoContenedor">
-                                <p class="textoFormato">RGB:</p>
-                                <p id="textoColorRGB" class="textoColor">
+                            <div className="textoFormatoContenedor">
+                                <p className="textoFormato">RGB:</p>
+                                <p id="textoColorRGB" className="textoColor">
                                     rgb(199, 204, 252)
                                 </p>
 
                                 <p>
                                     <i
-                                        class="bi bi-copy"
+                                        className="bi bi-copy"
                                         id="iconoCopiarRGB"
                                     ></i>
                                 </p>
@@ -75,15 +78,15 @@ function App() {
 
                 {/* <!-- fin section --> */}
                 {/* <!-- section --> */}
-                <section class="container explicationContainer">
-                    <p class="textoFueraContainer">
+                <section className="container explicationContainer">
+                    <p className="textoFueraContainer">
                         En CSS para colocar un color existen varias formas:
                     </p>
 
                     <hr />
                     {/* {<!-- article color por nombre --> */}
-                    <article class="articleExplication colorPorNombre">
-                        <h2 class="h2Title">Por nombres</h2>
+                    <article className="articleExplication colorPorNombre">
+                        <h2 className="h2Title">Por nombres</h2>
                         <p>
                             Se indica que color va a tener el elemento colocando
                             el nombre del color en ingles, teniendo un total de
@@ -91,7 +94,7 @@ function App() {
                         </p>
                         <p>
                             <span
-                                class="ejemploColor"
+                                className="ejemploColor"
                                 style="background-color: pink"
                             >
                                 Pink
@@ -99,7 +102,7 @@ function App() {
                         </p>
                         <p>
                             <span
-                                class="ejemploColor"
+                                className="ejemploColor"
                                 style="background-color: lightsalmon"
                             >
                                 Lightsalmon
@@ -107,7 +110,7 @@ function App() {
                         </p>
                         <p>
                             <span
-                                class="ejemploColor"
+                                className="ejemploColor"
                                 style="background-color: aquamarine"
                             >
                                 Aquamarine
@@ -117,8 +120,8 @@ function App() {
 
                     <hr />
                     {/* <!-- article color por hexadecimal --> */}
-                    <article class="articleExplication colorPorHexadecimal">
-                        <h2 class="h2Title">Formato Hexadecimal</h2>
+                    <article className="articleExplication colorPorHexadecimal">
+                        <h2 className="h2Title">Formato Hexadecimal</h2>
                         <p>
                             Cuando se define un color en este formato siempre se
                             debe iniciar con # seguido de 6 valores, ejemplo:
@@ -131,7 +134,7 @@ function App() {
                             a F en donde 0 representa la menor cantidad de color
                             y F representa la mayor cantidad de ese color
                         </p>
-                        <table class="tableHexadecimal">
+                        <table className="tableHexadecimal">
                             <th>Números decimales</th>
                             <th>Números hexadecimales</th>
                             <tr>
@@ -200,11 +203,11 @@ function App() {
                             </tr>
                         </table>
                         {/* <!-- Ejemplos hexadecimal --> */}
-                        <div class="containerEjemploHexadecimal">
+                        <div className="containerEjemploHexadecimal">
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor ejemploHexadecimal"
+                                    className="ejemploColor ejemploHexadecimal"
                                     style="background-color: #ff0000"
                                 >
                                     #FF0000
@@ -214,7 +217,7 @@ function App() {
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor"
+                                    className="ejemploColor"
                                     style="background-color: #00ff00"
                                 >
                                     #00FF00
@@ -224,7 +227,7 @@ function App() {
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor ejemploHexadecimal"
+                                    className="ejemploColor ejemploHexadecimal"
                                     style="background-color: #0000ff"
                                 >
                                     #0000FF
@@ -238,7 +241,7 @@ function App() {
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor ejemploHexadecimal"
+                                    className="ejemploColor ejemploHexadecimal"
                                     style="background-color: #000"
                                 >
                                     #000
@@ -248,7 +251,7 @@ function App() {
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor"
+                                    className="ejemploColor"
                                     style="background-color: #fff"
                                 >
                                     #FFF
@@ -263,7 +266,7 @@ function App() {
                             </p>
                             <p>
                                 <span
-                                    class="ejemploColor ejemploHexadecimal"
+                                    className="ejemploColor ejemploHexadecimal"
                                     style="background-color: #d412ff99"
                                 >
                                     #d412ff99
@@ -274,7 +277,7 @@ function App() {
                         <p>Otros valores de transparencia:</p>
                         <strong></strong>
                         {/* <!-- Tabla transparencia --> */}
-                        <table class="tableHexadecimal">
+                        <table className="tableHexadecimal">
                             <th>Porcentaje</th>
                             <th>Número</th>
                             <tr>
@@ -328,8 +331,8 @@ function App() {
 
                     <hr />
                     {/* <!-- article color por RGB --> */}
-                    <article class="articleExplication colorPorRGB">
-                        <h2 class="h2Title">Formato RGB</h2>
+                    <article className="articleExplication colorPorRGB">
+                        <h2 className="h2Title">Formato RGB</h2>
                         <p>
                             Como se había definido antes rgb es la combinación
                             de los colores
@@ -342,11 +345,11 @@ function App() {
                         </p>
 
                         {/* <!-- Ejemplos hexadecimal --> */}
-                        <div class="containerEjemploHexadecimal">
+                        <div className="containerEjemploHexadecimal">
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor ejemploHexadecimal"
+                                    className="ejemploColor ejemploHexadecimal"
                                     style="background-color: #ff0000"
                                 >
                                     rgb(255, 0, 0)
@@ -356,7 +359,7 @@ function App() {
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor"
+                                    className="ejemploColor"
                                     style="background-color: #00ff00"
                                 >
                                     rgb(0 255 0)
@@ -366,7 +369,7 @@ function App() {
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor ejemploHexadecimal"
+                                    className="ejemploColor ejemploHexadecimal"
                                     style="background-color: #0000ff"
                                 >
                                     rgb(0 0 255)
@@ -376,7 +379,7 @@ function App() {
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor ejemploHexadecimal"
+                                    className="ejemploColor ejemploHexadecimal"
                                     style="background-color: #000"
                                 >
                                     rgb(0 0 0)
@@ -386,7 +389,7 @@ function App() {
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor"
+                                    className="ejemploColor"
                                     style="background-color: #fff"
                                 >
                                     rgb(255 255 255)
@@ -402,7 +405,7 @@ function App() {
                         <p>
                             Ejemplo pasando de
                             <span
-                                class="ejemploColor ejemploHexadecimal"
+                                className="ejemploColor ejemploHexadecimal"
                                 style="background-color: rgb(212 18 255)"
                             >
                                 rgb(212 18 255)
@@ -411,7 +414,7 @@ function App() {
                         </p>
                         <p>
                             <span
-                                class="ejemploColor ejemploHexadecimal"
+                                className="ejemploColor ejemploHexadecimal"
                                 style="background-color: rgba(212, 18, 255, 0.5)"
                             >
                                 rgba(212, 18, 255, 0.5)
@@ -420,7 +423,7 @@ function App() {
                         </p>
                         <p>
                             <span
-                                class="ejemploColor ejemploHexadecimal"
+                                className="ejemploColor ejemploHexadecimal"
                                 style="background-color: rgba(212, 18, 255, 20%)"
                             >
                                 rgba(212, 18, 255, 20%)
@@ -431,8 +434,8 @@ function App() {
 
                     <hr />
                     {/* <!-- article color por HSL --> */}
-                    <article class="articleExplication colorPorRGB">
-                        <h2 class="h2Title">Formato HSL</h2>
+                    <article className="articleExplication colorPorRGB">
+                        <h2 className="h2Title">Formato HSL</h2>
                         <p>
                             En CSS, HSL significa (tono, saturación,
                             luminosidad)donde:
@@ -458,11 +461,11 @@ function App() {
                         </ul>
 
                         {/* <!-- Ejemplos hexadecimal --> */}
-                        <div class="containerEjemploHexadecimal">
+                        <div className="containerEjemploHexadecimal">
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor ejemploHexadecimal"
+                                    className="ejemploColor ejemploHexadecimal"
                                     style="background-color: #ff0000"
                                 >
                                     hsl(0, 100%, 50%)
@@ -473,7 +476,7 @@ function App() {
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor"
+                                    className="ejemploColor"
                                     style="background-color: #00ff00"
                                 >
                                     hsl(120, 100%, 50%)
@@ -484,7 +487,7 @@ function App() {
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor ejemploHexadecimal"
+                                    className="ejemploColor ejemploHexadecimal"
                                     style="background-color: #0000ff"
                                 >
                                     hsl(240, 100%, 50%)
@@ -507,7 +510,7 @@ function App() {
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor ejemploHexadecimal"
+                                    className="ejemploColor ejemploHexadecimal"
                                     style="background-color: #000"
                                 >
                                     hsl(200, 100%, 0%)
@@ -517,7 +520,7 @@ function App() {
                             <p>
                                 Siendo
                                 <span
-                                    class="ejemploColor"
+                                    className="ejemploColor"
                                     style="background-color: #fff"
                                 >
                                     hsl(35, 100%, 100%)
@@ -527,7 +530,7 @@ function App() {
                             <p>
                                 También se puede colocar el valor alfa:
                                 <span
-                                    class="ejemploColor ejemploHexadecimal"
+                                    className="ejemploColor ejemploHexadecimal"
                                     style="background-color: hsl(27 100% 50% / 0.3)"
                                 >
                                     hsl(27 100% 50% / 0.3)
@@ -536,7 +539,7 @@ function App() {
                         </div>
                     </article>
                     <hr />
-                    <p class="textoFueraContainer">
+                    <p className="textoFueraContainer">
                         Nota: El valor de alfa, en el formato RGB y HSL se puede
                         colocar en % o en su valor correspondiente en decimal,
                         esto separado por , o por /
@@ -547,7 +550,7 @@ function App() {
             {/* <!-- Fin main --> */}
 
             {/* <!-- Inicio footer --> */}
-            <footer class="footer">
+            <footer className="footer">
                 <a href=""></a>
             </footer>
             {/* <!-- Fin footer --> */}
